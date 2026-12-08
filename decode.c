@@ -87,14 +87,6 @@ Status decode_magic_string(DecodeInfo *decInfo)   // Decoding the magic string
    return e_success;
 }
 
-// Status decode_extn_s_f_(DecodeInfo *decInfo)   // decoding extn size and extn file data
-// {
-//     int extn_size=32;
-//     int extn_data=32;
-//     int total=extn_size+extn_data;
-//     char buffer[total];
-//     fread(buffer,1,total,decInfo->fptr_encoded_file);
-// }
  Status decode_extn_s_f_(DecodeInfo *decInfo)   // decoding extn size and extn file data
 {
     int extn_size=0;
