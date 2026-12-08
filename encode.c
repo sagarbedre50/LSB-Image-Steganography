@@ -102,23 +102,6 @@ Status read_and_validate_encode_args(uint argc,char *argv[], EncodeInfo *encInfo
         return e_failure;
     }
     encInfo->src_image_fname = argv[2];
-    // if(strstr(argv[3],".txt")==NULL )
-    // {
-    //     if(strstr(argv[3],".c")==NULL)
-    //     {
-    //          return e_failure;
-    //     }
-    //     else
-    //     {
-    //           encInfo->extn_secret_file=".c";
-    //           encInfo->secret_fname = argv[3];
-    //     } 
-    // }
-    // else
-    // {
-    //    encInfo->extn_secret_file=".txt";
-    //    encInfo->secret_fname = argv[3];
-    // }
      encInfo->secret_fname=argv[3];
      int count=0;
      static char buffer[100];
